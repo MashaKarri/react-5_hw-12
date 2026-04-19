@@ -25,6 +25,8 @@ export class Phonebook extends Component {
 
     if (savedContacts) {
       this.setState({ contacts: JSON.parse(savedContacts) });
+    } else {
+      localStorage.setItem("contacts", JSON.stringify(this.state.contacts));
     }
   }
 
